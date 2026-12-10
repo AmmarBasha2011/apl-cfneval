@@ -3,7 +3,7 @@
  "package": "cfneval",
  "version": "1.0.0",
  "title": "مكتبة cfneval للغة APL",
- "description": "مكتبة cfneval للغة APL. كلمات عربية للغة APL تلف حزمة cfneval.",
+ "description": "اختبار قوالب CloudFormation وتقييمها بأسماء عربية: إضافة المعاملات وتنفيذ الخطوات.",
  "entry": "cfneval_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
